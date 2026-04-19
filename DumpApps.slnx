@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RichHang\RichHang.csproj" />
+  <Project Path="CrashModes\CrashModes.csproj" />
+</Solution>
